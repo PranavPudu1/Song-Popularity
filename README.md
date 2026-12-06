@@ -9,6 +9,7 @@ We predict how many Spotify streams a hit song has. Then we check what that pred
 - **Live demo:** https://song-popularity-predictor-production.up.railway.app
 - **Notebook on Google Colab:** https://colab.research.google.com/drive/1vle-OMjntOHaiSA7hqvvhqRxVefdkFO5
 - **Slides:** [slides/Song_Popularity_Predictor_Slides.pdf](slides/Song_Popularity_Predictor_Slides.pdf)
+- **Project notes:** [docs/PROJECT_NOTES.md](docs/PROJECT_NOTES.md) explains every decision we made and why, and how the code runs.
 
 ![The demo comparing two estimates for Blinding Lights](images/demo_two_estimates.png)
 
@@ -94,7 +95,7 @@ Every song in this data was already a hit when it was collected, so this is a sn
 | `app/tests/` | Checks for the pipeline and the API. |
 | `figures/` | The four charts from the slides and the script that draws them. |
 | `slides/` | The presentation as a PDF. |
-| `docs/` | Our project proposal and progress report. |
+| `docs/` | Project notes (the decisions and the reasons behind them), our project proposal and progress report. |
 
 ## How to run it
 
