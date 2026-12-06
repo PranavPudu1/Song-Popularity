@@ -1,0 +1,7 @@
+.venv/
+web/node_modules/
+shots/
+tests/
+__pycache__/
+*.pyc
+.DS_Store
