@@ -1,6 +1,6 @@
 """Feature sets, preprocessing pipelines, models and nested artist-grouped cross-validation.
 
-Same design as sections 7 and 8 of Song_Popularity_Predictor.ipynb: the target is
+Same design as steps 7 to 9 of notebook/Song_Popularity_Predictor_Final.ipynb: the target is
 log1p(streams), every preprocessing step lives inside a scikit-learn pipeline so it is
 fitted on training folds only, and tuning happens in an inner grouped CV.
 """

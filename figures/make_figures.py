@@ -1,6 +1,6 @@
 """Charts for the final presentation, drawn the way the project notebook draws them.
 
-Same setup as Song_Popularity_Predictor.ipynb: matplotlib + seaborn with
+Same setup as notebook/Song_Popularity_Predictor_Final.ipynb: matplotlib + seaborn with
 sns.set_theme(style="whitegrid", context="notebook"), and the notebook's own plotting
 calls for the stream histograms, the model comparison and predicted-vs-actual.
 
@@ -42,7 +42,7 @@ def save(fig, name):
     print("saved", path.name)
 
 
-# 1. Stream distribution, raw and log1p (notebook cell "01_stream_distribution") ---------
+# 1. Stream distribution, raw and log1p (figure for slide 5 in the notebook) ---------
 dev = pd.DataFrame([{"streams": s["streams"]} for s in songs if s["split"] != "test"])
 
 fig, axes = plt.subplots(1, 2, figsize=(10, 4))
@@ -53,7 +53,7 @@ axes[1].set(title="log1p(streams)", xlabel="log1p(streams)", ylabel="Number of s
 plt.tight_layout()
 save(fig, "01_stream_distribution.png")
 
-# 2. Model comparison, R² per outer fold (notebook cell "03_model_comparison") ----------
+# 2. Model comparison, R² per outer fold (figure for slide 8 in the notebook) ----------
 fold_results = pd.DataFrame(
     [
         {"model": model, "feature_set": SET_LABELS[fs], "fold": i, "r2_log": r2}
@@ -90,7 +90,7 @@ ax.set_xlim(lo - 0.022, hi + 0.022)
 plt.tight_layout()
 save(fig, "07_feature_ablation.png")
 
-# 4. Predicted vs actual, model with reach (notebook cell "04_oof_predicted_vs_actual") --
+# 4. Predicted vs actual, model with reach (figure for slide 11 in the notebook) --
 d = pd.DataFrame(
     [{"track": s["track"], "streams_true": s["streams"], "streams_pred": s["pred"]["B"]["streams"]} for s in songs]
 )

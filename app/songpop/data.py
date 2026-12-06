@@ -1,8 +1,8 @@
 """Load, clean, group and split the Spotify Most Streamed Songs data.
 
-This follows Song_Popularity_Predictor.ipynb (sections 1 to 5) step for step, so the
+This follows notebook/Song_Popularity_Predictor_Final.ipynb (steps 1 to 5), so the
 cleaned table, the artist groups and the held-out test set are the same ones the
-notebook used.
+notebook uses.
 """
 from __future__ import annotations
 
